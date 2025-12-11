@@ -1,0 +1,45 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>tanıtım</title>
+</head>
+<style>
+        
+        /* === GENEL ARKA PLAN === */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+
+            background-color: #0a0a0a; /* Siyah arka plan */
+            background-image:
+                radial-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+                radial-gradient(rgba(255,255,255,0.03) 1px, transparent 1px);
+            background-position: 0 0, 12px 12px;
+            background-size: 24px 24px;
+
+            color: white;
+        }
+        </style>
+
+
+<body >    
+
+    <p>En Sevdiğiniz Renk: <input type="color" name="renk" style="background-color: #0a0a0a00;"></p>
+
+    <p>Doğum tarihi: <input type="date" name="dogumtarihi" style="background-color: #0a0a0a00;color: white;"></p>
+
+    <p>Ay ve Yıl: <input type="month" name="ay" style="background-color: #0a0a0a00;color: #ffffff;"></p>
+
+    <p>E-posta: <input type="email" name="eposta" style="background-color: #0a0a0a00; color: white;"></p>
+
+    <form action="uye.html" method="post">
+        <input type="radio" name="cinsiyet" value="erkek" checked> Erkek <br>
+        <input type="radio" name="cinsiyet" value="kadin"> Kadın <br><br>
+
+        <input type="submit" value="Gönder">
+        <input type="reset" value="Temizle">    
+    </form>
+    <a href="berat1.html"><h3>Ana Sayfaya Dön</h3></a> |
+
+</body>
+</html>
